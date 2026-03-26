@@ -1,1 +1,3 @@
+<<<<<<< HEAD
 FC = pixhawk_2.4.8
+
